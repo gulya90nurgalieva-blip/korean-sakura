@@ -55,4 +55,4 @@ function checkListen(i){let a=$('listenAnswer').value.trim().toLowerCase(),r=les
 const oldExample=example;example=function(x){return oldExample(x).replace('</div>',`<button data-word="${esc(x[0])}" onclick="saveWord(this)">${state.words.includes(x[0])?'★':'☆'}</button></div>`)};function saveWord(b){let w=b.dataset.word;state.words=state.words.includes(w)?state.words.filter(x=>x!==w):[...state.words,w];b.textContent=state.words.includes(w)?'★':'☆';save()}
 $('rate').insertAdjacentHTML('afterend','<p style="margin:8px 0 0">Громкость <input id="volume" type="range" min="0" max="1" step="0.05" value="1" style="width:95px"></p>');
 progress();notes();show('home');
-</script></body></html>
+</script><script src="slovar.js"></script><script src="dop.js"></script></body></html>
